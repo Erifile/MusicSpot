@@ -12,6 +12,8 @@ function loadLyrics(rawLyrics) {
     }
 
     const lines = rawLyrics.split('\n');
+    // находит строки вида [01:23.45], [01:23.456] или [01:23] 
+    // и разбивает их на минуты, секунды и миллисекунды.
     const timeRegex = /\[(\d{2}):(\d{2})(?:\.(\d{2,3}))?\]/;
 
     lines.forEach((line, index) => {
